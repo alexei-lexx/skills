@@ -39,3 +39,4 @@ npx skills add alexei-lexx/skills
 - `plain-prose`: language rules for chat replies, docs, code comments, and skills
 - `teach-me`: teaches or recaps a topic in small steps, from basics to advanced
 - `testing`: guides writing and reviewing Jest or Vitest tests
+- `yes-no`: answers a question with one word (yes, no, or unclear), with no explanation
