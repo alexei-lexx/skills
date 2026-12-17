@@ -43,3 +43,7 @@ Close out a finished change: check it, branch it right, commit it, push it, open
 - **If it has more commits**, draft the title and description (use the `format-github-pr` skill if available)
 - Create the pull request
 - Give the user the PR URL
+
+## Rules
+
+- MUST NOT mention AI authorship - write on behalf of a human developer
