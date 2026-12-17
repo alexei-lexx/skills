@@ -49,11 +49,13 @@ Start failure test names with `fails`, regardless of mechanism (throw, rejection
 
 Up to three nested `describe` levels, outer to inner:
 
-1. Class or module — `describe("WidgetService", ...)`
-2. Method or function — `describe("createWidget", ...)`
-3. Scenario context, optional — `describe("when parent is provided", ...)`
+1. Class - `describe("WidgetService", ...)`, only when tests cover a class
+2. Method or function - `describe("createWidget", ...)`
+3. Scenario context, optional - `describe("when parent is provided", ...)`
 
-Use level 3 to group tests that share a precondition that branches the method's behavior (input shape, entity state, mode flag). MUST hold 3+ `it` tests — branches with fewer stay flat under level 2. Name it `"when ..."`, present tense, no articles.
+Without a class, each function gets its own top-level `describe`.
+
+Use level 3 to group tests that share a precondition that branches the method's behavior (input shape, entity state, mode flag). MUST hold 3+ `it` tests. Branches with fewer tests stay flat under level 2. Name it `"when ..."`, present tense, no articles.
 
 ## Test structure per method
 
