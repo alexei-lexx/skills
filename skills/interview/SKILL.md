@@ -28,12 +28,17 @@ Present each question like this:
 4. Provide your own answer
 5. Let's discuss this first
 
+**Recommended:** option X. [evidence]
+
+**Alternative:** option Y. [why it also works]
+
 > Your choice:
 ```
 
 ## Rules
 
 - **One question at a time** - never batch questions
+- **Recommend an answer and name an alternative** - give evidence for the recommendation and tell why the alternative also works
 - **Wait for an explicit answer** - don't record or advance until the user picks one
 - **Adapt on the fly** - if an earlier answer makes a later question irrelevant, skip it; if it opens a new question, add it
 - **Accept any response form** - user can pick a number, type a free-form answer, or ask to discuss
