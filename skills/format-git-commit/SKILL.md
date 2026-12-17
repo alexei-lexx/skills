@@ -33,8 +33,8 @@ Read the diff and focus on:
 
 **Subject line:**
 
-- Describe what changes for the user — not what was technically done
-- Be specific — avoid generic messages like "update" or "fix"
+- Describe what changes for the user - not what was technically done
+- Be specific - avoid generic messages like "update" or "fix"
 - Cut every word that does not change meaning
 - Use imperative mood
 - Put code elements and file names in backticks, for example `myVar`, `MyClass`, `a > b`, `config.json`
@@ -55,7 +55,7 @@ Read the diff and focus on:
 - Put code elements and file names in backticks, for example `myVar`, `MyClass`, `a > b`, `config.json`
 
 - MUST NOT include technical details, implementation notes, or file changes
-- MUST NOT mention AI authorship — write on behalf of a human developer
+- MUST NOT mention AI authorship - write on behalf of a human developer
 
 ```
 add account creation modal

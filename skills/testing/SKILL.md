@@ -61,9 +61,9 @@ Use level 3 to group tests that share a precondition that branches the method's 
 
 Each method gets three groups of tests, separated by inline comments:
 
-1. **Happy path** — the expected success case(s)
-2. **Validation failures** — business rule violations (invalid input, uniqueness conflicts, missing entities, etc.)
-3. **Dependency failures** — errors returned or thrown by repositories, external APIs, or other services
+1. **Happy path** - the expected success case(s)
+2. **Validation failures** - business rule violations (invalid input, uniqueness conflicts, missing entities, etc.)
+3. **Dependency failures** - errors returned or thrown by repositories, external APIs, or other services
 
 Mark each group with its label as a comment before the first test in that group:
 
@@ -129,24 +129,24 @@ For rejections, use `await expect(fn()).rejects.toThrow(...)`.
 
 The paths below follow the backend layout.
 
-- **Model fakes** (entity objects) — `backend/src/utils/test-utils/models/<model name>-fakes.ts`
-- **Repository mocks** — `backend/src/utils/test-utils/repositories/<repository name>-mocks.ts`
-- **Repository-level fakes** (complex input types) — `backend/src/utils/test-utils/repositories/<repository name>-fakes.ts`
+- **Model fakes** (entity objects) - `backend/src/utils/test-utils/models/<model name>-fakes.ts`
+- **Repository mocks** - `backend/src/utils/test-utils/repositories/<repository name>-mocks.ts`
+- **Repository-level fakes** (complex input types) - `backend/src/utils/test-utils/repositories/<repository name>-fakes.ts`
 
-- **Service mocks** — `backend/src/utils/test-utils/services/<service name>-mocks.ts`
-- **Service-level fakes** (complex input types) — `backend/src/utils/test-utils/services/<service name>-fakes.ts`
+- **Service mocks** - `backend/src/utils/test-utils/services/<service name>-mocks.ts`
+- **Service-level fakes** (complex input types) - `backend/src/utils/test-utils/services/<service name>-fakes.ts`
 
-- **Provider/client mocks** — `backend/src/utils/test-utils/providers/<provider name>-mocks.ts`
-- **Provider-level fakes** (complex input types) — `backend/src/utils/test-utils/providers/<provider name>-fakes.ts`
+- **Provider/client mocks** - `backend/src/utils/test-utils/providers/<provider name>-mocks.ts`
+- **Provider-level fakes** (complex input types) - `backend/src/utils/test-utils/providers/<provider name>-fakes.ts`
 
 Reuse existing fakes and mocks. Create new ones if needed following the established patterns.
 
 When calling fakes, override only fields that drive the assertion or branching logic. Extra overrides imply the fields matter when they don't.
 
-Mock all dependencies — repositories, external API clients, other services.
+Mock all dependencies - repositories, external API clients, other services.
 Never call real implementations.
 
-MUST type mocked dependencies with the runner's mocked type when an interface is available — `jest.Mocked<InterfaceName>` (Jest) or `Mocked<InterfaceName>` imported from `vitest` (Vitest).
+MUST type mocked dependencies with the runner's mocked type when an interface is available - `jest.Mocked<InterfaceName>` (Jest) or `Mocked<InterfaceName>` imported from `vitest` (Vitest).
 MUST NOT use `ReturnType<typeof createMock...>` when an interface is available.
 
 ## Simulated errors
@@ -165,9 +165,9 @@ Examples:
 
 Run these checks in order and fix all failures before considering the work done:
 
-1. `npm test -- <test file path>` — all tests must pass
-2. `npm run typecheck` — no type errors
-3. `npm run format` — no lint errors
+1. `npm test -- <test file path>` - all tests must pass
+2. `npm run typecheck` - no type errors
+3. `npm run format` - no lint errors
 
 ## Reference
 
