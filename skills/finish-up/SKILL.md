@@ -27,8 +27,8 @@ Close out a finished change: check it, branch it right, commit it, push it, open
 ### Step 3 — Commit
 
 - Stage the relevant changes
-- Draft the commit message with the `format-git-commit` skill, if available
-- Commit once the user approves the message
+- Draft the commit message (use the `format-git-commit` skill if available)
+- Commit
 
 ### Step 4 — Push
 
@@ -40,6 +40,6 @@ Close out a finished change: check it, branch it right, commit it, push it, open
 - Check whether the branch already has an open pull request
 - If it has one, give the user its URL and stop
 - **If the branch has one commit**, use its subject as the PR title and its body as the PR description
-- **If it has more commits**, draft the title and description with the `format-github-pr` skill, if available
+- **If it has more commits**, draft the title and description (use the `format-github-pr` skill if available)
 - Create the pull request
 - Give the user the PR URL
