@@ -110,7 +110,7 @@ describe("WidgetService", () => {
       // Registration fails
       mockExternalApiClient.register.mockResolvedValue({
         success: false,
-        error: "Service unavailable",
+        error: "Something went wrong",
       });
 
       // Act
@@ -119,7 +119,7 @@ describe("WidgetService", () => {
       // Assert
       expect(result).toEqual({
         success: false,
-        error: "Service unavailable",
+        error: "Something went wrong",
       });
 
       expect(mockWidgetRepository.findByName).toHaveBeenCalledWith("Foo");

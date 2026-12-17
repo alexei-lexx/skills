@@ -147,6 +147,18 @@ Never call real implementations.
 MUST type mocked dependencies with the runner's mocked type when an interface is available — `jest.Mocked<InterfaceName>` (Jest) or `Mocked<InterfaceName>` imported from `vitest` (Vitest).
 MUST NOT use `ReturnType<typeof createMock...>` when an interface is available.
 
+## Simulated errors
+
+For error messages (throw, rejection, returned failure value):
+
+- Use a neutral message such as `"Something went wrong"` to show that the text does not matter
+- Use a real message only if the test needs it
+
+Examples:
+
+- Good: `new Error("Something went wrong")`
+- Bad: `new Error("Connection pool exhausted")`
+
 ## After writing
 
 Run these checks in order and fix all failures before considering the work done:
