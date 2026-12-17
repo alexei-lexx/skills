@@ -22,3 +22,9 @@ description: "Language rules for all prose the agent writes: chat replies, docum
 - One sentence per bullet, no period at the end
 - Use blockquotes only for citations, speech, and GitHub alerts
 - Do not put quotation marks around blockquote text
+
+## Characters
+
+- Use a hyphen (`-`) instead of an em dash or en dash
+- Use straight quotes (`"` or `'`) instead of curly quotes
+- Use three dots (`...`) instead of the ellipsis character
