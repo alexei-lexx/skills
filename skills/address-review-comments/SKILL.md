@@ -1,6 +1,6 @@
 ---
 name: address-review-comments
-description: "Process incoming PR review comments one by one: classify concerns, analyze code, present pros/cons and a suggested fix, let the user decide to fix or skip, and optionally post a reply to GitHub. Use when the user wants to work through review feedback, address Copilot or human reviewer comments, or triage PR concerns — even if they just say 'address the review', 'go through the comments', or 'process the PR feedback'."
+description: "Process incoming PR review comments one by one: classify concerns, analyze code, present pros/cons and a suggested fix, let the user decide to fix or skip, and optionally post a reply to GitHub. Use when the user wants to work through review feedback, address Copilot or human reviewer comments, or triage PR concerns - even if they just say 'address the review', 'go through the comments', or 'process the PR feedback'."
 ---
 
 # address-review-comments
@@ -9,19 +9,19 @@ Work through all review comments on a PR one concern at a time: classify, analyz
 
 ---
 
-## Step 1 — Resolve the PR
+## Step 1 - Resolve the PR
 
 Parse the user's argument:
 
-- **PR number** (e.g. `123`) — use directly
-- **GitHub URL** (e.g. `https://github.com/owner/repo/pull/123`) — extract the number and repo
-- **No argument** — detect the PR open for the current branch; if none exists, tell the user and stop
+- **PR number** (e.g. `123`) - use directly
+- **GitHub URL** (e.g. `https://github.com/owner/repo/pull/123`) - extract the number and repo
+- **No argument** - detect the PR open for the current branch; if none exists, tell the user and stop
 
 Load the PR title, base branch, head branch, and URL.
 
 ---
 
-## Step 2 — Fetch all comments
+## Step 2 - Fetch all comments
 
 Collect three types of comments. For each, record: author login, author type (Bot/User), comment body, creation timestamp, and any line/file metadata.
 
@@ -35,7 +35,7 @@ For every comment, determine whether the author is the **GitHub Copilot bot** (a
 
 ---
 
-## Step 3 — Handle resolved and outdated comments
+## Step 3 - Handle resolved and outdated comments
 
 Identify comments that are resolved or outdated:
 
@@ -50,12 +50,12 @@ Wait for the user's answer before proceeding.
 
 ---
 
-## Step 4 — Classify concerns
+## Step 4 - Classify concerns
 
 For each collected comment (after applying the resolved/outdated decision), classify it:
 
-- **Concern** — actionable feedback: a bug report, code quality issue, suggestion, question about correctness, or anything requiring a decision
-- **Noise** — not actionable: acknowledgments, praise, "LGTM", already-answered questions, or bot notifications without substance
+- **Concern** - actionable feedback: a bug report, code quality issue, suggestion, question about correctness, or anything requiring a decision
+- **Noise** - not actionable: acknowledgments, praise, "LGTM", already-answered questions, or bot notifications without substance
 
 Discard noise silently. Only concerns proceed to Step 5.
 
@@ -67,7 +67,7 @@ Report to the user:
 
 ---
 
-## Step 5 — Process concerns one by one
+## Step 5 - Process concerns one by one
 
 For each concern, repeat this loop:
 
@@ -100,7 +100,7 @@ Wait for the user's answer.
 
 ### 5c. If Fix
 
-1. Apply the fix — edit the relevant file(s) to implement the suggested change.
+1. Apply the fix - edit the relevant file(s) to implement the suggested change.
 2. Show the user what was changed (file and a brief description of the edit).
 3. Ask: "Post a reply comment to the PR? (y/n)"
 4. If yes, post a reply to the comment thread explaining what was fixed and why.
@@ -122,7 +122,7 @@ Wait for confirmation before proceeding.
 
 ---
 
-## Step 6 — Summary
+## Step 6 - Summary
 
 After all concerns have been processed, output a final summary:
 

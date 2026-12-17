@@ -51,7 +51,7 @@ Each item checklist:
 - Then list the sources used in research
 - Then deliver one item per message, using the item format below
 - Wait for a clear go-ahead ("next", "continue", "go ahead") before sending the next item
-- When the user's reply is anything besides a clear go-ahead — a question, a comment, or something off-topic — stay on this item and answer it
+- When the user's reply is anything besides a clear go-ahead - a question, a comment, or something off-topic - stay on this item and answer it
   - If the user asks about something a later item covers, tell that it comes later and do not go deeper
   - If the user asks for a fix, change only that part and don't rewrite the rest of the item
   - When fixing, remember future readers won't know the discussion and will see only the final version

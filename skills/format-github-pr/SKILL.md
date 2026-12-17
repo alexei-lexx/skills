@@ -1,6 +1,6 @@
 ---
 name: format-github-pr
-description: "Formats a GitHub pull request title and description. Use this skill whenever the user is about to create a PR, open a pull request, submit changes for review, or when asked to improve, format, clean up, rewrite, or polish a PR title or description — even if they just say 'make a PR', 'open a PR', 'update the PR desc', or provide a PR number/URL to fix. Produces well-formatted content ready for gh pr create / gh pr edit; does not create or update the PR itself."
+description: "Formats a GitHub pull request title and description. Use this skill whenever the user is about to create a PR, open a pull request, submit changes for review, or when asked to improve, format, clean up, rewrite, or polish a PR title or description - even if they just say 'make a PR', 'open a PR', 'update the PR desc', or provide a PR number/URL to fix. Produces well-formatted content ready for gh pr create / gh pr edit; does not create or update the PR itself."
 ---
 
 # format-github-pr
@@ -23,11 +23,11 @@ Format a GitHub pull request title and description that communicates _what_ chan
 - New PR: get the diff between the current branch and the base branch
 - If the diff includes a user-facing specification, treat it as a source of truth alongside the code
 
-Also factor in any context the user provided — they often know things the diff alone won't show (e.g. "this fixes the login bug" or "this is for issue #42").
+Also factor in any context the user provided - they often know things the diff alone won't show (e.g. "this fixes the login bug" or "this is for issue #42").
 
 ## Step 4: Write the title
 
-- Describe what changes for the user — not what was technically done
+- Describe what changes for the user - not what was technically done
 - Length: up to 50 characters or 10 words
 - Lowercase except proper nouns and acronyms (API, URL, CDK, AWS, etc.)
 - Use imperative mood
@@ -44,7 +44,7 @@ Also factor in any context the user provided — they often know things the diff
 
 ## Step 5: Write the description
 
-- Avoid long paragraphs — break prose into short sentences
+- Avoid long paragraphs - break prose into short sentences
 - Start each sentence on a new line
 - Use lowercase section headlines
 - Put code elements and file names in backticks, for example `myVar`, `MyClass`, `a > b`, `config.json`
@@ -55,7 +55,7 @@ Also factor in any context the user provided — they often know things the diff
   - When uncertain, ask the user before deciding which to use
 
 - MUST NOT include technical details, implementation notes, or file changes
-- MUST NOT mention AI authorship — write on behalf of a human developer
+- MUST NOT mention AI authorship - write on behalf of a human developer
 
 ### Sections
 

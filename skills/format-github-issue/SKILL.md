@@ -1,6 +1,6 @@
 ---
 name: format-github-issue
-description: "Formats and beautifies GitHub issue titles and descriptions. Use this skill whenever you are about to create a GitHub issue, update an existing issue, or when asked to improve, format, clean up, rewrite, or polish an issue title or description — even if the user just says 'fix the issue wording' or 'make this look better'. Produces well-formatted content ready for gh issue create / gh issue edit; does not create or update issues itself."
+description: "Formats and beautifies GitHub issue titles and descriptions. Use this skill whenever you are about to create a GitHub issue, update an existing issue, or when asked to improve, format, clean up, rewrite, or polish an issue title or description - even if the user just says 'fix the issue wording' or 'make this look better'. Produces well-formatted content ready for gh issue create / gh issue edit; does not create or update issues itself."
 ---
 
 # format-github-issue
@@ -9,8 +9,8 @@ Format and beautify a GitHub issue title and/or body to match project convention
 
 ## When to use
 
-- Before calling `gh issue create` — format the content first, then create
-- Before calling `gh issue edit` — format the content first, then update
+- Before calling `gh issue create` - format the content first, then create
+- Before calling `gh issue edit` - format the content first, then update
 - When asked to "improve", "clean up", "rewrite", "fix", or "beautify" an issue
 
 ## Workflow
@@ -31,7 +31,7 @@ If the type is ambiguous, ask before continuing.
 - Lowercase except proper nouns and acronyms (API, URL, CDK, AWS, etc.)
 - Non-bug issues: start with an action verb: `add`, `fix`, `show`, `move`, `rename`, `update`, `remove`, `enable`, `migrate`, `replace`, `merge`, `support`
 - Bug issues: describe the symptom (not an action verb)
-- 5–10 words, specific — describe the exact change or problem, not vague goals
+- 5-10 words, specific - describe the exact change or problem, not vague goals
 
 **Examples:**
 
@@ -48,15 +48,15 @@ Use the section structure for the classified type:
 
 Mandatory sections:
 
-- `## context` — explain why this feature is needed
-- `## solution` — describe the high-level approach
-- `## acceptance criteria` — checkboxes
+- `## context` - explain why this feature is needed
+- `## solution` - describe the high-level approach
+- `## acceptance criteria` - checkboxes
 
 Optional sections:
 
-- `## user flow` — step-by-step interaction
-- `## UI behavior` — interface details
-- `## notes` — constraints, edge cases
+- `## user flow` - step-by-step interaction
+- `## UI behavior` - interface details
+- `## notes` - constraints, edge cases
 
 ```markdown
 ## context
@@ -83,14 +83,14 @@ Add a weekday breakdown chart to the monthly reports page.
 
 Mandatory sections:
 
-- `## steps to reproduce` — clear, numbered steps (if reproducible)
-- `## current behavior` — what happens now
-- `## expected behavior` — what should happen instead
+- `## steps to reproduce` - clear, numbered steps (if reproducible)
+- `## current behavior` - what happens now
+- `## expected behavior` - what should happen instead
 
 Optional sections:
 
-- `## screenshots` — images to illustrate
-- `## additional context` — any other relevant info
+- `## screenshots` - images to illustrate
+- `## additional context` - any other relevant info
 
 Indicate the bug label in the output (see Output section).
 
@@ -114,10 +114,10 @@ Page 2 displays remaining transactions.
 
 Mandatory sections:
 
-- `## context` — background and motivation
-- `## current state` — what exists now
-- `## required changes` — what needs to change
-- `## benefits` — why this matters
+- `## context` - background and motivation
+- `## current state` - what exists now
+- `## required changes` - what needs to change
+- `## benefits` - why this matters
 
 ```markdown
 ## context
@@ -157,10 +157,10 @@ Body: `Rename "Apply filters" to "Apply" and "Clear filters" to "Clear"`
 
 ### 4. Writing guidelines
 
-- Concise and factual — no filler
+- Concise and factual - no filler
 - Use minimal prose
 - Bullet points over paragraphs
-- Avoid long paragraphs — break prose into short sentences
+- Avoid long paragraphs - break prose into short sentences
 - Each sentence on its own line
 - Feature/Bug: product-oriented language, focus on user impact, avoid implementation details unless necessary
 - Technical: technical language is fine, include code snippets when helpful

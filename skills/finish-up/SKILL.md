@@ -9,13 +9,13 @@ Close out a finished change: check it, branch it right, commit it, push it, open
 
 ## Workflow
 
-### Step 1 — Run final checks
+### Step 1 - Run final checks
 
 - Search the project for its lint and test commands, then run them
 - If any check fails, fix it before moving on
 - If you can't fix it, tell the user
 
-### Step 2 — Get on the right branch
+### Step 2 - Get on the right branch
 
 - Get the current branch
 - **If on main or master**, create and switch to a new branch with a name based on the changes
@@ -24,18 +24,18 @@ Close out a finished change: check it, branch it right, commit it, push it, open
   - If the branch name no longer fits the changes, ask the user whether to branch off
   - If yes, create the new branch and switch; otherwise stay on the current branch
 
-### Step 3 — Commit
+### Step 3 - Commit
 
 - Stage the relevant changes
 - Draft the commit message (use the `format-git-commit` skill if available)
 - Commit
 
-### Step 4 — Push
+### Step 4 - Push
 
 - Push the branch to the remote
 - If the branch has no upstream, set it on push
 
-### Step 5 — Open a pull request
+### Step 5 - Open a pull request
 
 - Check whether the branch already has an open pull request
 - If it has one, give the user its URL and stop
