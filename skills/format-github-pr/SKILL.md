@@ -31,6 +31,7 @@ Also factor in any context the user provided — they often know things the diff
 - Length: up to 50 characters or 10 words
 - Lowercase except proper nouns and acronyms (API, URL, CDK, AWS, etc.)
 - Use imperative mood
+- Put code elements and file names in backticks, for example `myVar`, `MyClass`, `a > b`, `config.json`
 - Do not use articles (a, an, the)
 - Cut every word that does not change meaning
 - No trailing period
@@ -46,6 +47,7 @@ Also factor in any context the user provided — they often know things the diff
 - Avoid long paragraphs — break prose into short sentences
 - Start each sentence on a new line
 - Use lowercase section headlines
+- Put code elements and file names in backticks, for example `myVar`, `MyClass`, `a > b`, `config.json`
 
 - If the branch addresses a GitHub issue, place the reference at the very end of the description:
   - Use `Close #<number>` (or `Fix`/`Resolve`) only when the PR fully satisfies the issue requirements

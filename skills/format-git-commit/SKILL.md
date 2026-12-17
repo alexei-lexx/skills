@@ -37,6 +37,7 @@ Read the diff and focus on:
 - Be specific — avoid generic messages like "update" or "fix"
 - Cut every word that does not change meaning
 - Use imperative mood
+- Put code elements and file names in backticks, for example `myVar`, `MyClass`, `a > b`, `config.json`
 
 - Length: up to 50 characters or 10 words
 - Lowercase except proper nouns and acronyms (API, URL, CDK, AWS, etc.)
@@ -51,6 +52,7 @@ Read the diff and focus on:
 
 - Use bullet points; no blank lines between them
 - Use normal text casing for bullet items (capitalize sentences, proper nouns, etc.) and active voice
+- Put code elements and file names in backticks, for example `myVar`, `MyClass`, `a > b`, `config.json`
 
 - MUST NOT include technical details, implementation notes, or file changes
 - MUST NOT mention AI authorship — write on behalf of a human developer
