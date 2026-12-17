@@ -1,11 +1,11 @@
 ---
 name: finish-up
-description: "Run final checks then land the branch and commit after finishing a change. Use whenever the user says they're done, wants to wrap up, finish up, or ship a change, or asks for final checks before committing. Also trigger on phrases like 'I'm done', 'ready to commit', 'wrap this up', or 'finish this off' after code changes."
+description: "Run final checks, then land the branch, commit, push, and open a pull request after finishing a change. Use whenever the user says they're done, wants to wrap up, finish up, or ship a change, or asks for final checks before committing. Also trigger on phrases like 'I'm done', 'ready to commit', 'wrap this up', or 'finish this off' after code changes."
 ---
 
 # finish-up
 
-Close out a finished change: check it, branch it right, commit it
+Close out a finished change: check it, branch it right, commit it, push it, open a pull request
 
 ## Workflow
 
@@ -29,3 +29,17 @@ Close out a finished change: check it, branch it right, commit it
 - Stage the relevant changes
 - Draft the commit message with the `format-git-commit` skill, if available
 - Commit once the user approves the message
+
+### Step 4 — Push
+
+- Push the branch to the remote
+- If the branch has no upstream, set it on push
+
+### Step 5 — Open a pull request
+
+- Check whether the branch already has an open pull request
+- If it has one, give the user its URL and stop
+- **If the branch has one commit**, use its subject as the PR title and its body as the PR description
+- **If it has more commits**, draft the title and description with the `format-github-pr` skill, if available
+- Create the pull request
+- Give the user the PR URL
