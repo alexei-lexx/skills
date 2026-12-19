@@ -32,9 +32,8 @@ npx skills add alexei-lexx/skills
 
 - `address-review-comments`: works through PR review comments one by one and helps fix or reply
 - `finish-up`: runs final checks, then lands the branch, commits, pushes, and opens a pull request
-- `format-git-commit`: drafts a commit message from the current changes
+- `format-commit-and-pr`: formats a commit message or a pull request title and description
 - `format-github-issue`: formats a GitHub issue title and description
-- `format-github-pr`: formats a GitHub pull request title and description
 - `interview`: gathers input from the user through a series of questions
 - `plain-prose`: language rules for chat replies, docs, code comments, and skills
 - `teach-me`: teaches or recaps a topic in small steps, from basics to advanced
