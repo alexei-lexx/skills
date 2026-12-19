@@ -132,9 +132,9 @@ If the diff addresses an issue, put the reference at the end:
 
 ## Output
 
-Return the title and the description in one code block, with a blank line between them:
+Return the title and the description in one `markdown` code block, with a blank line between them:
 
-```
+```markdown
 <title>
 
 <description>
