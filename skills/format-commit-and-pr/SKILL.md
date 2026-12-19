@@ -91,7 +91,7 @@ If the commit becomes part of a new or existing pull request:
 - Write short sentences
 - Start each sentence on a new line
 - Use lowercase section headings
-- For bullet items:
+- Use bullets for related scannable items
   - Write one fact per bullet
   - Do not put blank lines between them
   - Do not end them with a period
@@ -102,19 +102,23 @@ If the commit becomes part of a new or existing pull request:
 
 - **context**
   - Name the part of the user experience that the diff affects
-  - State the pain point or unmet need of the user
+  - State the problem or need of the user
   - Explain why the user needs this change
 - **before**
   - Describe the current behavior or limitations
-  - Use up to 3 bullet points, only the most important
+  - Give only the most important points
 - **after**
   - Describe the new behavior or improvements
-  - Use up to 3 bullet points, only the most important
+  - Give only the most important points
 - **implementation**
   - Summarize the approach
-  - List the decisions
-  - List the database changes
-  - List the API changes
+  - Describe these changes and the reasons for them:
+    - Architecture
+    - API
+    - Database
+    - Security
+    - Breaking changes
+  - Describe the main decisions and the reasons for them
 
 ### Issue
 
