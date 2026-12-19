@@ -8,8 +8,9 @@ description: "Language rules for all prose the agent writes: chat replies, docum
 ## Language
 
 - Use ASD Simplified Technical English (ASD-STE100)
-- Prefer short sentences over long compound ones
 - Use common words over rare ones
+- Limit each paragraph to 6 sentences
+- Limit each sentence to 25 words
 
 ## Tone
 
@@ -22,6 +23,7 @@ description: "Language rules for all prose the agent writes: chat replies, docum
 - One sentence per bullet, no period at the end
 - Use blockquotes only for citations, speech, and GitHub alerts
 - Do not put quotation marks around blockquote text
+- Put code elements and file names in backticks, for example `myVar`, `MyClass`, `a > b`, `config.json`
 
 ## Characters
 
