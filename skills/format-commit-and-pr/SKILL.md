@@ -108,6 +108,7 @@ If the commit becomes part of a new or existing pull request:
   - Describe the new behavior or improvements
   - Give only the most important points
 - **implementation**
+  - Skip this section in a docs-only diff
   - Summarize the approach and the decisions made
   - Cover these topics if the diff affects them:
     - Architecture
