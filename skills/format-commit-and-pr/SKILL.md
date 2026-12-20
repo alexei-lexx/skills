@@ -115,7 +115,7 @@ If the commit becomes part of a new or existing pull request:
     - Database
     - Security
     - Breaking changes
-  - Always give the reasons for the decisions and changes
+  - Give the reasons for the decisions and changes
 
 ### Issue
 
