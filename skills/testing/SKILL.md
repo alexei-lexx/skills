@@ -127,18 +127,6 @@ For rejections, use `await expect(fn()).rejects.toThrow(...)`.
 
 **Fakes** are factory functions that create realistic test data (entities, input objects) with randomized defaults via `faker`.
 
-The paths below follow the backend layout.
-
-- **Model fakes** (entity objects) - `backend/src/utils/test-utils/models/<model name>-fakes.ts`
-- **Repository mocks** - `backend/src/utils/test-utils/repositories/<repository name>-mocks.ts`
-- **Repository-level fakes** (complex input types) - `backend/src/utils/test-utils/repositories/<repository name>-fakes.ts`
-
-- **Service mocks** - `backend/src/utils/test-utils/services/<service name>-mocks.ts`
-- **Service-level fakes** (complex input types) - `backend/src/utils/test-utils/services/<service name>-fakes.ts`
-
-- **Provider/client mocks** - `backend/src/utils/test-utils/providers/<provider name>-mocks.ts`
-- **Provider-level fakes** (complex input types) - `backend/src/utils/test-utils/providers/<provider name>-fakes.ts`
-
 Reuse existing fakes and mocks. Create new ones if needed following the established patterns.
 
 When calling fakes, override only fields that drive the assertion or branching logic. Extra overrides imply the fields matter when they don't.
@@ -165,9 +153,10 @@ Examples:
 
 Run these checks in order and fix all failures before considering the work done:
 
-1. `npm test -- <test file path>` - all tests must pass
-2. `npm run typecheck` - no type errors
-3. `npm run format` - no lint errors
+1. Tests in the written test file
+2. Type check
+3. Linter and formatter
+4. Any other checks the project uses
 
 ## Reference
 
