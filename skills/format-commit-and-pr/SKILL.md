@@ -17,8 +17,8 @@ For a **commit**:
 
 For a **pull request**:
 
-- If the user gives a PR number or URL, or the current branch has a PR, get the PR details and diff
-- If there is no PR, get the diff between the given or current branch and the base branch
+- If the user gives a PR number or URL, or the current branch has an open or draft PR, get the PR details and diff
+- If there is no open or draft PR, get the diff between the given or current branch and the base branch
 - Also use other context from the user
 
 ## Focus
@@ -54,12 +54,13 @@ The summary is the part of the title after the prefix.
 
 ### Style
 
+- Follow the `plain-prose` skill
+- If a rule below conflicts with `plain-prose`, the rule below overrides it
 - Up to 55 characters or 10 words, including the prefix
 - Use imperative mood
 - Lowercase except proper nouns and acronyms (API, URL, CDK, AWS, etc.)
 - Do not use articles (a, an, the)
 - No trailing period
-- Put code elements and file names in backticks, for example `myVar`, `MyClass`, `a > b`, `config.json`
 
 ### Examples
 
@@ -87,23 +88,19 @@ If the commit becomes part of a new or existing pull request:
 
 ### Style
 
-- Do not write long paragraphs
-- Write short sentences
-- Start each sentence on a new line
-- Use lowercase section headings
-- Use bullets for related scannable items
-  - Write one fact per bullet
-  - Do not put blank lines between them
-  - Do not end them with a period
-  - Use normal text casing (capitalize sentences, proper nouns, etc.)
-- Put code elements and file names in backticks, for example `myVar`, `MyClass`, `a > b`, `config.json`
+- Follow the `plain-prose` skill
+- If a rule below conflicts with `plain-prose`, the rule below overrides it
+- Write each section in prose
+- Use bullets only for related scannable items
+- Lowercase headings
+- Start headings at level 2 (`##`)
 
 ### Sections
 
 - **context**
   - Name the part of the user experience that the diff affects
   - State the problem or need of the user
-  - Explain why the user needs this change
+  - If the diff fixes a bug, state its cause
 - **before**
   - Describe the current behavior or limitations
   - Give only the most important points
@@ -111,14 +108,14 @@ If the commit becomes part of a new or existing pull request:
   - Describe the new behavior or improvements
   - Give only the most important points
 - **implementation**
-  - Summarize the approach
-  - Describe these changes and the reasons for them:
+  - Summarize the approach and the decisions made
+  - Cover these topics if the diff affects them:
     - Architecture
     - API
     - Database
     - Security
     - Breaking changes
-  - Describe the main decisions and the reasons for them
+  - Give the reasons for the decisions and changes
 
 ### Issue
 
