@@ -35,15 +35,22 @@ Name tests in present tense describing the expected behavior, not the implementa
 
 Omit articles (`a`, `an`, `the`) from test names and comments.
 
-Start failure test names with `fails`, regardless of mechanism (throw, rejection, returned failure value). The name then stays stable if the mechanism changes.
-
 - Good: `it("creates new widget")`
 - Bad: `it("creates a new widget")`
 - Bad: `it("should create new widget")`
 
+Start failure test names with one of the following prefixes, regardless of mechanism (throw, rejection, returned failure value). The name then stays stable if the mechanism changes.
+
+- `fails ...` when the error or failure type does not matter
+- `fails with <error or failure type> ...` when the type is part of the expected behavior
+- `propagates ...` when the unit does not handle a failure from a dependency and passes it on unchanged
+
 - Good: `it("fails when name is empty")`
+- Good: `it("fails with ConflictError when name is already taken")`
+- Good: `it("propagates error from API call")`
 - Bad: `it("returns failure when name is empty")`
 - Bad: `it("throws when name is empty")`
+- Bad: `it("throws ConflictError when name is already taken")`
 
 ## Describe nesting
 
