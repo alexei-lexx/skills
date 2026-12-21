@@ -100,7 +100,7 @@ describe("WidgetService", () => {
 
     // Dependency failures
 
-    it("fails when external API fails", async () => {
+    it("propagates error from API call", async () => {
       // Arrange
       const userId = faker.string.uuid();
 
